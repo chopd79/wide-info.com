@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WIDE INFO | 현역 대작 프로듀서의 영화과 온라인 입시 아카데미</title>
+  <meta name="description" content="WIDE INFO | 한양대 연극영화과 × 현역 대작 프로듀서의 영화과 온라인 입시 아카데미. 전국 영화과 입시요강 검색, 수시 6장 무료 진단, 90분 실기 해부 라이브 특강·1:1 실기 컨설팅 안내." />
+  <meta name="theme-color" content="#09090b" />
+  <meta property="og:title" content="WIDE INFO | 현역 대작 프로듀서의 영화과 온라인 입시 아카데미" />
+  <meta property="og:description" content="한양대 연극영화과 × 현역 대작 프로듀서 군단. 전국 영화과 입시요강 한눈에 찾기, 수시 6장 무료 진단, 90분 실기 해부 라이브 특강." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://chopd79.github.io/wide-info.com/" />
+  <meta property="og:image" content="https://chopd79.github.io/wide-info.com/assets/hero-or-pd.webp" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fbbf24'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' text-anchor='middle' fill='%2309090b'%3EWI%3C/text%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Noto Sans KR', 'Inter', sans-serif;
+      word-break: keep-all;
+      background-color: #09090b;
+      color: #f4f4f5;
+    }
+    .film-grain {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-400 selection:text-zinc-950">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 border-b border-zinc-800/80 bg-zinc-950/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5 text-lg font-bold tracking-tight text-white">
+        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-400 text-zinc-950">
+          <i data-lucide="clapperboard" class="h-4 w-4"></i>
+        </span>
+        <span>WIDE <span class="text-amber-400">INFO</span></span>
+      </a>
+
+      <nav class="hidden items-center gap-6 text-sm font-medium text-zinc-300 md:flex">
+        <a href="#mentors" class="transition hover:text-amber-400">프로듀서 강사진</a>
+        <a href="#universities" class="transition hover:text-amber-400">전국 입시요강</a>
+        <a href="#diagnosis" class="transition hover:text-amber-400">수시 6장 진단</a>
+        <a href="#curriculum" class="transition hover:text-amber-400">12주 통합 커리큘럼</a>
+        <a href="#pricing" class="transition hover:text-amber-400">수강 안내</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button id="btn-open-modal-nav" type="button" class="hidden rounded-lg bg-amber-400 px-4 py-2 text-sm font-semibold text-zinc-950 transition hover:bg-amber-300 sm:inline-flex">
+          90분 특강 신청
+        </button>
+        <button id="btn-mobile-menu" type="button" aria-label="메뉴 열기" class="inline-flex items-center justify-center rounded-lg border border-zinc-800 p-2 text-zinc-300 hover:bg-zinc-900 md:hidden">
+          <i data-lucide="menu" class="h-5 w-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="hidden border-t border-zinc-800 bg-zinc-950 px-4 py-4 md:hidden">
+      <div class="flex flex-col gap-3 text-sm font-medium text-zinc-300">
+        <a href="#mentors" class="mobile-nav-link py-1.5 hover:text-amber-400">프로듀서 강사진</a>
+        <a href="#universities" class="mobile-nav-link py-1.5 hover:text-amber-400">전국 입시요강</a>
+        <a href="#diagnosis" class="mobile-nav-link py-1.5 hover:text-amber-400">수시 6장 진단</a>
+        <a href="#curriculum" class="mobile-nav-link py-1.5 hover:text-amber-400">12주 통합 커리큘럼</a>
+        <a href="#pricing" class="mobile-nav-link py-1.5 hover:text-amber-400">수강 안내</a>
+        <button id="btn-open-modal-mobile" type="button" class="mt-2 w-full rounded-lg bg-amber-400 px-4 py-2.5 text-center text-sm font-semibold text-zinc-950">
+          90분 실기 특강 신청하기
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative overflow-hidden border-b border-zinc-800/80">
+    <div class="absolute inset-0">
+      <img src="assets/hero-or-pd.webp" width="1200" height="675" alt="영화 제작 현장의 카메라와 조명 스튜디오" class="h-full w-full object-cover object-center opacity-45" decoding="async" fetchpriority="high" />
+      <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/75 to-zinc-950/40"></div>
+    </div>
+
+    <div class="relative mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24 lg:py-28">
+      <div class="max-w-3xl">
+        <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3.5 py-1 text-xs font-semibold text-amber-300">
+          <span>한양대 연극영화과 × 20년 차 현역 대작 프로듀서 군단</span>
+        </div>
+        <h1 class="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl sm:leading-[1.15]">
+          학원식 암기 답안은 그만.<br />
+          <span class="text-amber-400">프로듀서의 눈</span>으로 합격을 설계합니다.
+        </h1>
+        <p class="mt-5 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
+          &lt;기생충&gt;, &lt;설국열차&gt;, &lt;신과함께&gt;, &lt;모가디슈&gt;를 만든 20년 경력의 현직 프로듀서들이 직접 지도합니다. 지방에서도 서울 최상위권의 기획·작문·구술 면접 실력을 완성하세요.
+        </p>
+
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <a href="#diagnosis" class="inline-flex items-center justify-center gap-2 rounded-xl bg-amber-400 px-6 py-3.5 text-sm font-bold text-zinc-950 shadow-lg shadow-amber-400/20 transition hover:bg-amber-300">
+            <i data-lucide="compass" class="h-4 w-4"></i>
+            내 성적·성향별 수시 6장 무료 진단
+          </a>
+          <button id="btn-hero-apply" type="button" class="inline-flex items-center justify-center gap-2 rounded-xl border border-zinc-700 bg-zinc-900/80 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur transition hover:border-amber-400/60 hover:bg-zinc-800">
+            <i data-lucide="play-circle" class="h-4 w-4 text-amber-400"></i>
+            90분 실기 해부 라이브 특강 신청
+          </button>
+        </div>
+
+        <div class="mt-10 grid grid-cols-3 gap-4 border-t border-zinc-800/80 pt-6 sm:max-w-xl">
+          <div>
+            <div class="text-xl font-bold text-white sm:text-2xl">20년+</div>
+            <div class="text-xs text-zinc-400">상업영화·OTT 현장 경력</div>
+          </div>
+          <div>
+            <div class="text-xl font-bold text-white sm:text-2xl">100%</div>
+            <div class="text-xs text-zinc-400">비대면 전국 실시간 첨삭</div>
+          </div>
+          <div>
+            <div class="text-xl font-bold text-white sm:text-2xl">4개 트랙</div>
+            <div class="text-xs text-zinc-400">수도권·지방대 전형 완비</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mentors Section -->
+  <section id="mentors" class="film-grain border-b border-zinc-800/80 py-16 sm:py-20">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="mb-10 max-w-2xl">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Instructors</span>
+        <h2 class="mt-2 text-2xl font-bold text-white sm:text-3xl">시간강사가 아닌, 현역 기획·제작 프로듀서 직강</h2>
+        <p class="mt-2 text-sm text-zinc-400 sm:text-base">교수님들이 실기와 면접에서 가장 보고 싶어 하는 '찍을 수 있는 이야기'와 '프로덕션 감각'을 전수합니다.</p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-3">
+        <!-- Mentor 1: 조성환 PD -->
+        <div class="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-900/70 p-6 transition hover:border-amber-400/40">
+          <div>
+            <div class="mb-4 flex items-center justify-between">
+              <span class="rounded-md bg-amber-400/15 px-2.5 py-1 text-xs font-semibold text-amber-300">기획·제작 · 투자·피칭 담당</span>
+              <i data-lucide="film" class="h-5 w-5 text-zinc-500"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white">조성환 PD</h3>
+            <p class="mt-1 text-xs text-zinc-400">한양대학교 연극영화학과 · NYFA 프로듀싱코스 수료 · 현장 20년+</p>
+            <p class="mt-4 text-sm leading-relaxed text-zinc-300">
+              &lt;마이 뉴 파트너&gt;·&lt;국가대표&gt; 제작을 거쳐 &lt;석조저택살인사건&gt;·&lt;대배우&gt;를 기획·제작프로듀서로 만들었고, &lt;모가디슈&gt;·&lt;더문&gt; 및 다수 원작 IP·오리지널 기획 진행에 참여했습니다. 입시 실기를 ‘시험 답안’이 아니라 <strong class="text-white">현장에서 통하는 이야기</strong>로 다시 세웁니다.
+            </p>
+            <blockquote class="mt-4 border-l-2 border-amber-400/60 pl-3 text-xs italic text-zinc-300">
+              “면접은 답을 외우는 자리가 아니라, 사람을 설득하는 자리입니다.”
+            </blockquote>
+          </div>
+          <div class="mt-5 border-t border-zinc-800 pt-4">
+            <div class="text-xs font-semibold text-zinc-400">담당 영역 및 이력</div>
+            <div class="mt-1.5 flex flex-wrap gap-1.5 text-xs text-zinc-200">
+              <span class="rounded bg-zinc-800 px-2 py-0.5">기획·제작</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">투자·피칭</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">한국영화프로듀서조합(PGK)</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">&lt;석조저택살인사건&gt;</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">&lt;국가대표&gt;</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">&lt;모가디슈&gt;</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">&lt;더문&gt;</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">다수 원작 IP·오리지널 기획</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mentor 2: 서수석 PD -->
+        <div class="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-900/70 p-6 transition hover:border-amber-400/40">
+          <div>
+            <div class="mb-4 flex items-center justify-between">
+              <span class="rounded-md bg-amber-400/15 px-2.5 py-1 text-xs font-semibold text-amber-300">장면구성 · 스토리텔링 담당</span>
+              <i data-lucide="video" class="h-5 w-5 text-zinc-500"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white">서수석 PD</h3>
+            <p class="mt-1 text-xs text-zinc-400">한양대학교 연극영화학과 · &lt;신과함께 1·2부&gt;·&lt;외계+인 1·2부&gt;</p>
+            <p class="mt-4 text-sm leading-relaxed text-zinc-300">
+              리얼라이즈·케이퍼필름 제작실장, 로드픽쳐스·씨앗필름 라인프로듀서를 거쳐 &lt;신과함께 1·2부&gt;·&lt;스윙키즈&gt;·&lt;킹메이커&gt;·&lt;외계+인 1·2부&gt;·&lt;아마존활명수&gt; 등 대형 상업영화 제작에 참여했습니다. 장면구성과 스토리텔링 첨삭을 맡습니다.
+            </p>
+            <blockquote class="mt-4 border-l-2 border-amber-400/60 pl-3 text-xs italic text-zinc-300">
+              “장면은 감이 아니라 선택입니다. 선택에는 이유가 있어야 합니다.”
+            </blockquote>
+          </div>
+          <div class="mt-5 border-t border-zinc-800 pt-4">
+            <div class="text-xs font-semibold text-zinc-400">담당 영역 및 대표작</div>
+            <div class="mt-1.5 flex flex-wrap gap-1.5 text-xs text-zinc-200">
+              <span class="rounded bg-zinc-800 px-2 py-0.5">장면구성</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">스토리텔링</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">상업영화 제작</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">&lt;신과함께 1·2부&gt;</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">&lt;외계+인 1·2부&gt;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mentor 3: 박민철 PD -->
+        <div class="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-900/70 p-6 transition hover:border-amber-400/40">
+          <div>
+            <div class="mb-4 flex items-center justify-between">
+              <span class="rounded-md bg-amber-400/15 px-2.5 py-1 text-xs font-semibold text-amber-300">제작 실무 · 포트폴리오 담당</span>
+              <i data-lucide="award" class="h-5 w-5 text-zinc-500"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white">박민철 PD</h3>
+            <p class="mt-1 text-xs text-zinc-400">한양대학교 연극영화학과 · &lt;기생충&gt;·&lt;설국열차&gt; · 패트릭픽쳐스 대표</p>
+            <p class="mt-4 text-sm leading-relaxed text-zinc-300">
+              오퍼스필름 프로덕션매니저로 시작해 루이스픽쳐스·바른손ENA·하이브미디어코프 프로듀서로 &lt;기생충&gt;·&lt;옥자&gt;·&lt;설국열차&gt;·&lt;보통의가족&gt;·&lt;말할수없는비밀&gt; 제작에 참여했습니다. 학생의 답변이 <strong class="text-white">실제로 만들어질 이야기</strong>인지를 먼저 짚으며 제작 실무와 포트폴리오 첨삭을 맡습니다.
+            </p>
+          </div>
+          <div class="mt-5 border-t border-zinc-800 pt-4">
+            <div class="text-xs font-semibold text-zinc-400">담당 영역 및 대표작</div>
+            <div class="mt-1.5 flex flex-wrap gap-1.5 text-xs text-zinc-200">
+              <span class="rounded bg-zinc-800 px-2 py-0.5">제작 실무</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">현장 경험</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">포트폴리오</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">&lt;기생충&gt;</span>
+              <span class="rounded bg-zinc-800 px-2 py-0.5">&lt;설국열차&gt;·&lt;옥자&gt;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- University Explorer -->
+  <section id="universities" class="border-b border-zinc-800/80 bg-zinc-950 py-16 sm:py-20">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-400">2027 Admission Map</span>
+          <h2 class="mt-2 text-2xl font-bold text-white sm:text-3xl">전국 영화과 입시요강 한눈에 찾기</h2>
+          <p class="mt-1.5 text-sm text-zinc-400">수도권부터 지방대까지, 내게 맞는 실기 유형을 필터링해 보세요.</p>
+        </div>
+
+        <div class="relative w-full md:w-64">
+          <i data-lucide="search" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-500"></i>
+          <input id="univ-search" type="text" placeholder="대학명 검색 (예: 한예종, 청주대)" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 py-2.5 pl-9 pr-3 text-sm text-white placeholder-zinc-500 focus:border-amber-400 focus:outline-none" />
+        </div>
+      </div>
+
+      <!-- Filters -->
+      <div class="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap gap-2" role="group" aria-label="전형 유형 필터">
+          <button type="button" data-type="all" class="univ-type-btn rounded-lg bg-amber-400 px-3.5 py-1.5 text-xs font-semibold text-zinc-950 transition">전체 유형</button>
+          <button type="button" data-type="writing" class="univ-type-btn rounded-lg border border-zinc-800 bg-zinc-900 px-3.5 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-zinc-700">필기·이야기구성</button>
+          <button type="button" data-type="oral" class="univ-type-btn rounded-lg border border-zinc-800 bg-zinc-900 px-3.5 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-zinc-700">구술·장면분석</button>
+          <button type="button" data-type="holistic" class="univ-type-btn rounded-lg border border-zinc-800 bg-zinc-900 px-3.5 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-zinc-700">학종·포트폴리오</button>
+        </div>
+
+        <div class="flex gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 p-1" role="group" aria-label="권역 필터">
+          <button type="button" data-region="all" class="univ-region-btn rounded-md bg-zinc-800 px-3 py-1 text-xs font-semibold text-white">전국</button>
+          <button type="button" data-region="capital" class="univ-region-btn rounded-md px-3 py-1 text-xs font-medium text-zinc-400 hover:text-white">수도권</button>
+          <button type="button" data-region="local" class="univ-region-btn rounded-md px-3 py-1 text-xs font-medium text-zinc-400 hover:text-white">지방권</button>
+        </div>
+      </div>
+
+      <div id="univ-grid" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+      <div id="univ-empty" class="hidden rounded-2xl border border-zinc-800 bg-zinc-900/50 py-12 text-center text-sm text-zinc-400">
+        조건에 맞는 대학이 없습니다. 필터를 초기화해 보세요.
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Diagnosis Tool -->
+  <section id="diagnosis" class="border-b border-zinc-800/80 bg-zinc-900/40 py-16 sm:py-20">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="grid gap-8 lg:grid-cols-12 lg:items-start">
+        <div class="lg:col-span-5">
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Free Diagnostic</span>
+          <h2 class="mt-2 text-2xl font-bold text-white sm:text-3xl">나에게 맞는 수시 6장 &amp; 수강 트랙 무료 진단</h2>
+          <p class="mt-3 text-sm leading-relaxed text-zinc-400">
+            내신 등급과 표현 성향(글쓰기 vs 말하기)에 따라 공략해야 할 대학군이 완전히 다릅니다. 10초 만에 최적 지원 전략을 확인하세요.
+          </p>
+
+          <form id="diag-form" class="mt-6 space-y-4 rounded-2xl border border-zinc-800 bg-zinc-950 p-5 sm:p-6">
+            <div>
+              <label for="diag-grade" class="mb-1.5 block text-xs font-semibold text-zinc-300">현재 내신 등급대 (국·영 중심)</label>
+              <select id="diag-grade" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none">
+                <option value="high">1~2등급대 (상위권 학종/수능 병행)</option>
+                <option value="mid" selected>3~4등급대 (실기 70~80% 중심)</option>
+                <option value="low">5등급 이하 / 검정고시·N수생 (실기 올인)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="diag-strength" class="mb-1.5 block text-xs font-semibold text-zinc-300">가장 자신 있는 표현 방식</label>
+              <select id="diag-strength" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none">
+                <option value="writing" selected>장면 묘사·글쓰기 (작문/이야기 구성)</option>
+                <option value="oral">논리적 말하기·토론 (구술면접/장면 분석)</option>
+                <option value="portfolio">교내 활동·단편 제작 경험 (학종/스토리보드)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="diag-region" class="mb-1.5 block text-xs font-semibold text-zinc-300">희망 지원 권역</label>
+              <select id="diag-region" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none">
+                <option value="all" selected>전국 전체 (수도권 + 지방 우수 실기대 포함)</option>
+                <option value="capital">수도권 집중 (인서울 · 경기권)</option>
+              </select>
+            </div>
+
+            <button type="submit" class="w-full rounded-xl bg-amber-400 py-3 text-sm font-bold text-zinc-950 transition hover:bg-amber-300">
+              맞춤 지원 대학 &amp; 트랙 결과 보기
+            </button>
+          </form>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div id="diag-result" class="rounded-2xl border border-amber-400/30 bg-zinc-950 p-6 sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800 pb-4">
+              <div>
+                <div class="text-xs font-semibold text-amber-400">진단 리포트</div>
+                <h3 id="diag-title" class="mt-1 text-xl font-bold text-white">실기 80% 이상 · 서사/작문 집중 전략</h3>
+              </div>
+              <span id="diag-badge" class="rounded-full bg-amber-400/15 px-3 py-1 text-xs font-semibold text-amber-300">추천: 라이브 첨삭반</span>
+            </div>
+
+            <p id="diag-desc" class="mt-4 text-sm leading-relaxed text-zinc-300"></p>
+
+            <div class="mt-5">
+              <div class="mb-2.5 text-xs font-semibold text-zinc-400">추천 지원 대학 포트폴리오</div>
+              <div id="diag-univs" class="grid gap-2.5 sm:grid-cols-2"></div>
+            </div>
+
+            <div class="mt-6 flex flex-col gap-3 rounded-xl bg-zinc-900 p-4 sm:flex-row sm:items-center sm:justify-between">
+              <div class="text-xs text-zinc-300">
+                <strong class="text-white">프로듀서 1:1 정밀 상담이 필요하신가요?</strong><br />
+                진단 결과를 바탕으로 90분 특강 및 수강 상담을 연결해 드립니다.
+              </div>
+              <button id="btn-diag-apply" type="button" class="shrink-0 rounded-lg bg-white px-4 py-2 text-xs font-bold text-zinc-950 transition hover:bg-amber-300">
+                이 트랙으로 신청하기
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12-Week Integrated Curriculum -->
+  <section id="curriculum" class="border-b border-zinc-800/80 bg-zinc-950 py-16 sm:py-20">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="mb-8 max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">12-Week Integrated Architecture</span>
+        <h2 class="mt-2 text-2xl font-bold text-white sm:text-3xl">전국 영화과 대응 12주 통합 커리큘럼</h2>
+        <p class="mt-2 text-sm text-zinc-400">공통 코어(1~4주) → 3대 유형별 트랙(5~8주) → 대학별 파이널 팩(9~12주)의 모듈형 로드맵으로, 모든 실기 전형을 빈틈없이 대비합니다.</p>
+        <p class="mt-1.5 text-xs text-zinc-500">실제 모집은 30일 미만 단기 특강과 1:1 집중 클리닉 단위로 진행하며, 12주 일정은 무료 진단 상담에서 학생별로 조정합니다.</p>
+      </div>
+
+      <!-- Phase Stepper -->
+      <div class="mb-6 grid gap-3 sm:grid-cols-3" role="tablist" aria-label="12주 커리큘럼 단계 선택">
+        <button type="button" data-phase="1" class="phase-tab rounded-2xl border border-amber-400/60 bg-amber-400/10 p-4 text-left transition">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-amber-400">PHASE 01 · 1~4주</span>
+            <span class="rounded bg-amber-400/20 px-2 py-0.5 text-[11px] font-semibold text-amber-300">공통 필수</span>
+          </div>
+          <div class="mt-1.5 text-base font-bold text-white">공통 코어 과정</div>
+          <div class="mt-0.5 text-xs text-zinc-300">해설 영상 + 주간 기초 첨삭 (서사·미장센·실무)</div>
+        </button>
+
+        <button type="button" data-phase="2" class="phase-tab rounded-2xl border border-zinc-800 bg-zinc-900/60 p-4 text-left transition hover:border-zinc-700">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-zinc-400">PHASE 02 · 5~8주</span>
+            <span class="rounded bg-zinc-800 px-2 py-0.5 text-[11px] font-semibold text-zinc-300">3대 트랙 분기</span>
+          </div>
+          <div class="mt-1.5 text-base font-bold text-zinc-200">유형별 단기 집중 클리닉</div>
+          <div class="mt-0.5 text-xs text-zinc-400">서사작문 / 구술분석 / 콘티·순발력 선택</div>
+        </button>
+
+        <button type="button" data-phase="3" class="phase-tab rounded-2xl border border-zinc-800 bg-zinc-900/60 p-4 text-left transition hover:border-zinc-700">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-zinc-400">PHASE 03 · 9~12주</span>
+            <span class="rounded bg-zinc-800 px-2 py-0.5 text-[11px] font-semibold text-zinc-300">수시·정시 직전</span>
+          </div>
+          <div class="mt-1.5 text-base font-bold text-zinc-200">대학별 파이널 팩</div>
+          <div class="mt-0.5 text-xs text-zinc-400">지원 대학 고사시간 100% 재현 + 3:1 면접</div>
+        </button>
+      </div>
+
+      <!-- Dynamic Curriculum Detail Stage -->
+      <div id="curr-detail" class="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-6 sm:p-8"></div>
+    </div>
+  </section>
+
+  <!-- Pricing Tiers -->
+  <section id="pricing" class="border-b border-zinc-800/80 bg-zinc-900/30 py-16 sm:py-20">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="mb-10 text-center">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Programs &amp; Tuition</span>
+        <h2 class="mt-2 text-2xl font-bold text-white sm:text-3xl">30일 미만 단기 특강 · 1:1 진학 컨설팅 3가지</h2>
+        <p class="mt-2 text-sm text-zinc-400">장기 월정액 원격강의가 아닌, 단기 특강과 회당·집중 클리닉으로 운영합니다. 수강료는 무료 진단·상담 후 안내드립니다.</p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-3">
+        <!-- Program 1 -->
+        <div class="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-950 p-6">
+          <div>
+            <div class="text-xs font-bold text-zinc-400">PROGRAM 01 · 단기 원데이 특강</div>
+            <h3 class="mt-2 text-xl font-bold text-white">90분 실기 해부 라이브 특강</h3>
+            <div class="mt-4">
+              <span class="text-2xl font-extrabold text-white">무료 진단·상담 후 안내</span>
+              <div class="mt-1 text-xs text-zinc-400">1회 90분 라이브 · 단기 원데이 특강</div>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-sm text-zinc-300">
+              <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i><span>주요 대학 실기 기출 유형 30선, 프로듀서가 직접 해설</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i><span>로그라인·3막 구조·구술 답변 프레임 90분 압축 정리</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i><span>영화 제작 전 과정 실무 용어 100선 PDF 제공</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i><span>특강 후 실시간 질의응답으로 내 약점 1차 진단</span></li>
+            </ul>
+          </div>
+          <button type="button" data-plan="90분 실기 해부 라이브 특강" class="plan-apply-btn mt-8 w-full rounded-xl border border-zinc-700 bg-zinc-900 py-3 text-sm font-semibold text-white transition hover:border-amber-400 hover:bg-zinc-800">
+            이 특강 신청하기
+          </button>
+        </div>
+
+        <!-- Program 2 -->
+        <div class="relative flex flex-col justify-between rounded-2xl border-2 border-amber-400 bg-zinc-950 p-6 shadow-xl shadow-amber-400/10">
+          <span class="absolute -top-3 right-6 rounded-full bg-amber-400 px-3 py-0.5 text-xs font-bold text-zinc-950">BEST · 진단 후 추천</span>
+          <div>
+            <div class="text-xs font-bold text-amber-400">PROGRAM 02 · 회당 / 단기 4주 미만 집중 클리닉</div>
+            <h3 class="mt-2 text-xl font-bold text-white">1:1 실기 첨삭 · 수시 6장 전략 컨설팅</h3>
+            <div class="mt-4">
+              <span class="text-2xl font-extrabold text-white">무료 진단·상담 후 안내</span>
+              <div class="mt-1 text-xs text-zinc-400">회당 컨설팅 · 단기 집중 클리닉</div>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-sm text-zinc-300">
+              <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i><span>실시간 화상 모의실기 &amp; PD 1:1 첨삭 (회당 신청)</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i><span>다대일 화상 모의 구술면접 집중 클리닉</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i><span>수시 6장 원서 조합 1:1 전략 점검</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i><span>4주 미만 단기 클리닉으로 원서 접수 직전까지 집중</span></li>
+            </ul>
+          </div>
+          <button type="button" data-plan="1:1 실기 첨삭 · 수시 6장 전략 컨설팅" class="plan-apply-btn mt-8 w-full rounded-xl bg-amber-400 py-3 text-sm font-bold text-zinc-950 transition hover:bg-amber-300">
+            컨설팅 신청하기
+          </button>
+        </div>
+
+        <!-- Program 3 -->
+        <div class="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-950 p-6">
+          <div>
+            <div class="text-xs font-bold text-zinc-400">PROGRAM 03 · 파이널 단기 집중</div>
+            <h3 class="mt-2 text-xl font-bold text-white">파이널 실전 모의면접 · 포트폴리오 1:1 코칭</h3>
+            <div class="mt-4">
+              <span class="text-2xl font-extrabold text-white">상담 후 맞춤 안내</span>
+              <div class="mt-1 text-xs text-zinc-400">단기 집중 · 지원 대학 확정 후 맞춤 진행</div>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-sm text-zinc-300">
+              <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i><span>조성환·서수석·박민철 프로듀서 전담 1:1 코칭</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i><span>한예종 2차·건국대 스토리보드·학종 포트폴리오 대비</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i><span>AI 툴 활용 단편 시각화·포트폴리오 제작</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i><span>지원 대학별 고사시간 100% 재현 모의면접 &amp; 피드백</span></li>
+            </ul>
+          </div>
+          <button type="button" data-plan="파이널 실전 모의면접 · 포트폴리오 1:1 코칭" class="plan-apply-btn mt-8 w-full rounded-xl border border-zinc-700 bg-zinc-900 py-3 text-sm font-semibold text-white transition hover:border-amber-400 hover:bg-zinc-800">
+            파이널 코칭 문의하기
+          </button>
+        </div>
+      </div>
+
+      <p class="mt-6 text-center text-xs text-zinc-500">모든 과정은 30일 미만 단기 특강 및 1:1 진학·실기 컨설팅 중심으로 운영되며, 세부 일정과 수강료는 무료 진단·상담 후 안내드립니다.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 sm:py-20">
+    <div class="mx-auto max-w-3xl px-4 sm:px-6">
+      <h2 class="mb-8 text-center text-2xl font-bold text-white">자주 묻는 질문</h2>
+      <div class="space-y-3" id="faq-list">
+        <div class="rounded-xl border border-zinc-800 bg-zinc-900/50">
+          <button type="button" class="faq-btn flex w-full items-center justify-between px-5 py-4 text-left text-sm font-semibold text-white">
+            <span>지방에 거주 중인데 온라인 수업만으로도 실기 합격이 가능한가요?</span>
+            <i data-lucide="chevron-down" class="h-4 w-4 text-zinc-400 transition-transform"></i>
+          </button>
+          <div class="faq-body hidden border-t border-zinc-800 px-5 py-4 text-sm leading-relaxed text-zinc-300">
+            네, 영화과 실기는 미술·무용과 달리 글쓰기(스토리 구성), 이미지 분석, 구술면접이 핵심입니다. 화상 오픈캠 타임어택과 실시간 첨삭, 압박 모의면접 시스템을 통해 서울 오프라인 학원 이상의 밀도로 훈련할 수 있습니다.
+          </div>
+        </div>
+
+        <div class="rounded-xl border border-zinc-800 bg-zinc-900/50">
+          <button type="button" class="faq-btn flex w-full items-center justify-between px-5 py-4 text-left text-sm font-semibold text-white">
+            <span>그림을 전혀 못 그리는데 건국대 스토리보드나 한예종을 준비할 수 있나요?</span>
+            <i data-lucide="chevron-down" class="h-4 w-4 text-zinc-400 transition-transform"></i>
+          </button>
+          <div class="faq-body hidden border-t border-zinc-800 px-5 py-4 text-sm leading-relaxed text-zinc-300">
+            스토리보드 실기는 소묘 실력이 아니라 '카메라 앵글, 숏 사이즈, 인물 동선, 컷의 연결 의도'를 평가합니다. 현장 프로듀서들이 실제 콘티 설계 방식과 AI 시각화 툴을 활용해 연출 의도를 명확히 그리는 법을 지도합니다.
+          </div>
+        </div>
+
+        <div class="rounded-xl border border-zinc-800 bg-zinc-900/50">
+          <button type="button" class="faq-btn flex w-full items-center justify-between px-5 py-4 text-left text-sm font-semibold text-white">
+            <span>한양대·동국대·성균관대처럼 실기가 없는 학종/정시 전형도 대비해 주시나요?</span>
+            <i data-lucide="chevron-down" class="h-4 w-4 text-zinc-400 transition-transform"></i>
+          </button>
+          <div class="faq-body hidden border-t border-zinc-800 px-5 py-4 text-sm leading-relaxed text-zinc-300">
+            네. 한양대 영화전공(정시 수능·학종), 성균관대(학종 면접), 동국대(Do Dream 학종) 지망생을 위한 고1~고2 단편 기획 캠프 및 세특·면접 대비 트랙을 별도로 운영합니다.
+          </div>
+        </div>
+
+        <div class="rounded-xl border border-zinc-800 bg-zinc-900/50">
+          <button type="button" class="faq-btn flex w-full items-center justify-between px-5 py-4 text-left text-sm font-semibold text-white">
+            <span>수업은 어떤 형태로 운영되나요? 월 단위 정규 강의를 들어야 하나요?</span>
+            <i data-lucide="chevron-down" class="h-4 w-4 text-zinc-400 transition-transform"></i>
+          </button>
+          <div class="faq-body hidden border-t border-zinc-800 px-5 py-4 text-sm leading-relaxed text-zinc-300">
+            WIDE INFO는 30일 미만 단기 특강 및 1:1 진학·실기 컨설팅 중심으로 운영합니다. ① 90분 실기 해부 라이브 특강(단기 원데이 특강), ② 1:1 실기 첨삭·수시 6장 전략 컨설팅(회당/단기 4주 미만 집중 클리닉), ③ 파이널 실전 모의면접·포트폴리오 1:1 코칭(단기 집중) 가운데 무료 진단·상담 후 필요한 과정만 선택해 들으시면 됩니다. 수강료는 무료 진단·상담 후 과정별로 안내드립니다.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-zinc-800 bg-zinc-950 py-8 text-center text-xs text-zinc-500">
+    <div class="mx-auto max-w-6xl px-4">
+      <p class="font-semibold text-zinc-300">WIDE INFO · 문의 <a href="mailto:chopd79@naver.com" class="underline decoration-zinc-700 underline-offset-2 hover:text-amber-400">chopd79@naver.com</a> · © 2026 WIDE INFO</p>
+      <p class="mt-1">입시 요강은 최종 지원 시 각 대학 입학처 공고를 반드시 재확인하시기 바랍니다.</p>
+    </div>
+  </footer>
+
+  <!-- Application Modal -->
+  <div id="apply-modal" class="fixed inset-0 z-50 hidden items-center justify-center overflow-y-auto bg-black/75 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-md rounded-2xl border border-zinc-800 bg-zinc-950 p-6 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
+        <h3 class="text-lg font-bold text-white">특강 · 1:1 상담 신청</h3>
+        <button id="btn-close-modal" type="button" aria-label="닫기" class="rounded-lg p-1 text-zinc-400 hover:bg-zinc-900 hover:text-white">
+          <i data-lucide="x" class="h-5 w-5"></i>
+        </button>
+      </div>
+
+      <form id="modal-form" class="mt-4 space-y-3.5">
+        <div>
+          <label for="m-plan" class="mb-1 block text-xs font-semibold text-zinc-300">선택 프로그램</label>
+          <select id="m-plan" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none">
+            <option value="90분 실기 해부 라이브 특강">90분 실기 해부 라이브 특강 (단기 원데이)</option>
+            <option value="1:1 실기 첨삭 · 수시 6장 전략 컨설팅">1:1 실기 첨삭 · 수시 6장 전략 컨설팅 (회당 / 단기 클리닉)</option>
+            <option value="파이널 실전 모의면접 · 포트폴리오 1:1 코칭">파이널 실전 모의면접 · 포트폴리오 1:1 코칭 (단기 집중)</option>
+            <option value="무료 진단 · 상담 먼저 받기">무료 진단 · 상담 먼저 받기</option>
+          </select>
+        </div>
+        <div>
+          <label for="m-name" class="mb-1 block text-xs font-semibold text-zinc-300">학생(또는 학부모) 성함</label>
+          <input id="m-name" type="text" required placeholder="예: 김OO" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2.5 text-sm text-white placeholder-zinc-500 focus:border-amber-400 focus:outline-none" />
+        </div>
+        <div>
+          <label for="m-contact" class="mb-1 block text-xs font-semibold text-zinc-300">연락처 또는 카카오톡 ID</label>
+          <input id="m-contact" type="text" required placeholder="예: 010-0000-0000" class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2.5 text-sm text-white placeholder-zinc-500 focus:border-amber-400 focus:outline-none" />
+        </div>
+        <div>
+          <label for="m-target" class="mb-1 block text-xs font-semibold text-zinc-300">목표 대학 / 현재 고민</label>
+          <textarea id="m-target" rows="2" placeholder="예: 한예종·서울예대 지망, 구술면접이 걱정됩니다." class="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-sm text-white placeholder-zinc-500 focus:border-amber-400 focus:outline-none"></textarea>
+        </div>
+        <button type="submit" class="w-full rounded-xl bg-amber-400 py-3 text-sm font-bold text-zinc-950 transition hover:bg-amber-300">
+          신청 접수하기
+        </button>
+        <p class="text-[11px] leading-relaxed text-zinc-500">접수 내용은 이 기기에 저장되며, 접수 후 <span class="text-zinc-400">이메일로 보내기</span> 또는 <span class="text-zinc-400">신청 내용 복사</span>로 chopd79@naver.com 에 바로 전달하실 수 있습니다.</p>
+      </form>
+
+      <div id="modal-done" class="mt-4 hidden">
+        <div class="rounded-xl border border-amber-400/40 bg-amber-400/10 p-4">
+          <div class="text-xs font-semibold text-amber-300">신청 접수 완료</div>
+          <div id="done-title" class="mt-1 text-sm font-bold text-white">신청이 접수되었습니다.</div>
+          <p id="done-note" class="mt-2 text-xs leading-relaxed text-zinc-300">신청 내용을 이 기기에 저장했습니다. 아래 <strong class="text-amber-300">이메일로 보내기</strong>를 누르면 chopd79@naver.com 으로 신청 내용이 담긴 메일이 열립니다. 메일 앱이 없다면 <strong class="text-amber-300">신청 내용 복사</strong> 후 문자·카카오톡으로 보내 주세요.</p>
+        </div>
+        <dl id="done-summary" class="mt-4 space-y-1.5 rounded-xl border border-zinc-800 bg-zinc-900 p-4 text-xs"></dl>
+        <p class="mt-2 text-[11px] text-zinc-500">접수번호 <span id="done-receipt" class="font-semibold text-zinc-300"></span></p>
+        <div class="mt-4 grid gap-2 sm:grid-cols-2">
+          <a id="btn-mailto" href="#" class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-amber-400 px-4 py-3 text-sm font-bold text-zinc-950 transition hover:bg-amber-300">
+            <i data-lucide="mail" class="h-4 w-4"></i>
+            이메일로 보내기
+          </a>
+          <button id="btn-copy" type="button" class="inline-flex items-center justify-center gap-1.5 rounded-xl border border-zinc-700 bg-zinc-900 px-4 py-3 text-sm font-semibold text-white transition hover:border-amber-400 hover:bg-zinc-800">
+            <i data-lucide="copy" class="h-4 w-4"></i>
+            <span id="btn-copy-label">신청 내용 복사</span>
+          </button>
+        </div>
+        <textarea id="copybox" readonly class="mt-3 hidden h-24 w-full rounded-xl border border-zinc-800 bg-zinc-900 p-3 text-[11px] leading-relaxed text-zinc-300"></textarea>
+        <button id="btn-done-close" type="button" class="mt-3 w-full rounded-xl border border-zinc-800 bg-zinc-950 py-2.5 text-xs font-semibold text-zinc-300 transition hover:bg-zinc-900">
+          닫기
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="pointer-events-none fixed bottom-5 right-5 z-50 hidden max-w-sm rounded-xl border border-amber-400/40 bg-zinc-900 px-4 py-3 text-sm font-medium text-white shadow-2xl"></div>
+
+  <script>
+    const UNIVERSITIES = [
+      { name: "한국예술종합학교", dept: "영상원 영화과", region: "capital", type: "writing", ratio: "1차 실기 80% · 2차 60%+구술 40%", detail: "1차 글쓰기(150분), 2차 이야기구성(180분)+구술시험" },
+      { name: "중앙대학교", dept: "영화전공", region: "capital", type: "writing", ratio: "실기 80% + 내신 20%", detail: "제시 소재(영상·이미지·문장) 서술 120분, 수능최저 적용" },
+      { name: "세종대학교", dept: "영화예술학과(연출제작)", region: "capital", type: "writing", ratio: "1차 실기 100% · 2차 발표 60%", detail: "1단계 스토리구성 180분, 2단계 5분 내 구술 발표" },
+      { name: "서울예술대학교", dept: "영상학부 영화전공", region: "capital", type: "writing", ratio: "실기 80% + 내신 20%", detail: "제시어 작문(50분) + 이미지 분석(10분) + 구두문답" },
+      { name: "건국대학교", dept: "영화전공", region: "capital", type: "writing", ratio: "1차 서류 · 2차 실기", detail: "2차 스토리보드 실기 신설 (컷 분할 및 연출 감각)" },
+      { name: "국민대학교", dept: "공연예술학부 영화전공", region: "capital", type: "writing", ratio: "1차 실기 70% · 2차 면접 30%", detail: "시의 일부를 기승전결 스토리로 재창작(90분) + 작품집 면접" },
+      { name: "단국대학교", dept: "공연영화학부 영화전공", region: "capital", type: "writing", ratio: "1차 실기 80% · 2차 면접 30%", detail: "지정 상황·키워드 기반 이야기 구성(180분) + 2차 압박면접" },
+      { name: "서경대학교", dept: "영화영상학과", region: "capital", type: "oral", ratio: "1차 구술 100% · 2차 실기 80%", detail: "시나리오 분석 구술 및 창작 필기 병행" },
+      { name: "숭실대학교", dept: "예술창작학부 영화예술", region: "capital", type: "oral", ratio: "1차 실기 60% · 2차 실기 100%", detail: "1단계 스토리구성 구술(3분30초), 2단계 영상비평(6분30초)" },
+      { name: "수원대학교", dept: "영화예술(영화영상)", region: "capital", type: "oral", ratio: "실기 88.2% + 교과 11.8%", detail: "당일 시나리오 분석(캐릭터·촬영기법·사운드) 후 구술 5분" },
+      { name: "용인대학교", dept: "영화영상학과", region: "capital", type: "oral", ratio: "실기 70% + 교과 30%", detail: "A4 1장 시나리오를 어떻게 장면화할지 구술 4분 + 질의" },
+      { name: "성결대학교", dept: "영화영상학과", region: "capital", type: "oral", ratio: "실기 80% + 교과 20%", detail: "제시문답(아이러니·딜레마 장면) 40분 구성 후 구술 + 자유문답" },
+      { name: "청주대학교", dept: "영화영상학과", region: "local", type: "oral", ratio: "실기 80% + 교과 20%", detail: "모집인원 54명 대규모 선발, 장면구성 + 질의응답" },
+      { name: "경성대학교", dept: "연극영화학부 영화전공", region: "local", type: "oral", ratio: "실기 90% + 교과 10%", detail: "이야기구성 구술발표 + 전공 질의응답 (부산 대표)" },
+      { name: "공주대학교", dept: "영상학과", region: "local", type: "writing", ratio: "실기 70% + 교과 30%", detail: "영화 시나리오 이야기 분석, 추론 및 구성" },
+      { name: "동국대학교", dept: "영화영상학과", region: "capital", type: "holistic", ratio: "학종 서류 + 면접 (실기 없음)", detail: "Do Dream·기회균형·학교장추천: 1단계 서류 3.5배수 → 2단계 1단계 70% + 면접 30%(약 10분)" },
+      { name: "성균관대학교", dept: "영상학과", region: "capital", type: "holistic", ratio: "학종 중심 · 실기 없음 (정시 수능 100%)", detail: "2단계 이야기구성·구술 발표 포함 [△], 정시 수능 100% 15명" },
+      { name: "경희대학교", dept: "연극영화학과(영화연출·제작)", region: "capital", type: "holistic", ratio: "학종·논술 중심 · 실기 없음", detail: "정시 수능 100% 8명 · 국제캠퍼스 실기우수자 16명(실기 60+교과 28) 별도" },
+      { name: "한양대학교", dept: "연극영화학과(영화전공)", region: "capital", type: "holistic", ratio: "정시 수능 90% + 학종 10%", detail: "영화전공 실기 미실시(연출및스탭은 그룹토론+면접, 전과 불가)" }
+    ];
+
+    const PHASE_DATA = {
+      1: {
+        badge: "PHASE 01 · 1~4주차 (전 학생 공통 필수)",
+        title: "공통 코어: 모든 영화과 실기의 60%를 관통하는 프로듀서 기초",
+        desc: "대학과 전형에 관계없이 반드시 갖춰야 할 서사 구조, 시나리오 독해, 영화 제작 실무 용어, 3분 구술 프레임을 프로듀서 해설 영상과 주간 기초 과제로 완성합니다.",
+        weeks: [
+          { w: "WEEK 01", pd: "조성환 PD", title: "프로듀서의 서사 공식", body: "상업영화 기획안 기반 로그라인 1줄 설계와 주인공 결핍·장애물 3막 구조화" },
+          { w: "WEEK 02", pd: "서수석 PD", title: "시나리오 브레이크다운", body: "대본·스틸컷에서 인물의 목표, 공간의 의미, 씬의 전환점을 10분 내 추출하는 훈련" },
+          { w: "WEEK 03", pd: "박민철 PD", title: "영화 언어와 제작 실무 50선", body: "숏·앵글·3점 조명·편집·사운드 및 프리~포스트 스태프 역할 현장 사례 정리" },
+          { w: "WEEK 04", pd: "합동 직강", title: "투자 피칭식 3분 구술 프레임", body: "학원식 암기 답변 탈피, 나만의 영화 비평 3편 완성 및 구조화 말하기 드릴" }
+        ]
+      },
+      2: {
+        badge: "PHASE 02 · 5~8주차 (지원 대학 유형별 3대 트랙 분기)",
+        title: "유형별 소수정예 단기 집중 클리닉 (트랙 A · B · C)",
+        desc: "공통 코어를 마친 뒤, 본인이 주력으로 지원하는 대학군에 맞춰 3개 트랙 중 하나를 선택해 주 1회 실시간 화상 타임어택과 PD 1:1 첨삭을 받습니다.",
+        tracks: {
+          A: {
+            label: "트랙 A · 장문 서사·작문반",
+            univs: "한예종 · 중앙대 · 세종대 · 단국대 · 국민대 · 백석예대(C)",
+            pd: "조성환 PD 전담 + 한양대 연영과 1차 문장 조교",
+            summary: "90~180분 장문 스토리 구성, 시(詩) 각색, 제시 소재 서술을 상업영화 트리트먼트 수준으로 끌어올리는 집중 작문 트랙입니다.",
+            drills: [
+              "한예종·세종·단국 대비: 180분(약 1,600자) 장문 이야기 구성 및 중반부 플롯 장치 설계",
+              "중앙·국민 대비: 수능최저 병행 고효율 90~120분 타임어택 + 시(詩) 서사 재창작",
+              "2단계 연계: 작성한 시놉시스 기반 5분 발표·작품집(포스터·스틸컷) 구술 방어"
+            ]
+          },
+          B: {
+            label: "트랙 B · 구술·시나리오 분석반",
+            univs: "서경대 · 숭실대 · 청주대 · 경성대 · 수원대 · 용인대 · 성결대 · 대진대 · 중부대 · 순천향대 · 서일대 · 한국영상대",
+            pd: "서수석 PD 전담 + 현업 PD 압박면접단",
+            summary: "당일 배부된 시나리오와 상황을 10분 안에 분석해 3~5분 구술 발표로 설득하고, 제작 실무 꼬리질문을 완벽히 방어하는 트랙입니다.",
+            drills: [
+              "청주·수원·서일·경성 대비: 당일 시나리오 캐릭터·촬영·사운드 분석 5분 브리핑",
+              "서경·숭실 2단계 대비: 50분 한 줄 로그라인 창작 필기 + 6분 30초 영상 비평 구조화",
+              "대진·중부·순천향 대비: 영화 제작 전 과정 기초지식 50선 퀴즈 및 1:1 압박 문답"
+            ]
+          },
+          C: {
+            label: "트랙 C · 스토리보드·순발력반",
+            univs: "건국대(스토리보드 신설) · 서울예대 · 동아방송예대 · 백석예대(B)",
+            pd: "박민철·조성환 PD 합동 (포트폴리오·AI 시각화)",
+            summary: "그림 실력이 아닌 '카메라 앵글·숏 분할·동선 설계'로 승부하는 콘티 실기와 30초~10분 초단기 즉흥 스토리텔링 특화 트랙입니다.",
+            drills: [
+              "건국·백석(B) 대비: 180도 법칙·숏 사이즈 전환을 적용한 20칸 스토리보드 설계 공식",
+              "서울예대·동아방송예대 대비: 사진 1장 30초 구상 → 3분 즉흥 스토리텔링 & 이미지 분석",
+              "시각화 포트폴리오: AI 이미지 툴을 활용한 키비주얼·3컷 콘티 레퍼런스 제작 실습"
+            ]
+          }
+        }
+      },
+      3: {
+        badge: "PHASE 03 · 9~12주차 (수시 6장 · 정시 직전 파이널)",
+        title: "대학별 파이널 팩: 실제 고사장 100% 시뮬레이션",
+        desc: "원서 접수가 확정된 6개 지원 대학의 실제 시험 시간표와 동일한 환경에서 최종 모의고사를 치르고, 현업 PD 3인 심사위원단의 다대일 면접으로 합격을 확정 짓습니다.",
+        modules: [
+          { tag: "모듈 01", title: "대학별 제한시간 100% 오픈캠 모의실기", body: "서울예대(50분+10분), 세종·단국(180분), 서경(5분 구술+50분 로그라인), 숭실(3분30초+6분30초) 등 지원 대학 규격 그대로 주 2회 실전 응시" },
+          { tag: "모듈 02", title: "현업 PD 3인 다대일 화상 압박 모의면접", body: "조성환·서수석·박민철 PD 3인이 실제 교수진처럼 들어가 5분 발표 + 3분 압박 질의응답 전 과정을 녹화·복기" },
+          { tag: "모듈 03", title: "개인별 최종 약점 처방전 & 원서 6장 점검", body: "10월 초 중복 일정 회피, 내신 반영 과목 유불리 최종 점검, 시험 직전 7일간 반복할 맞춤형 구술·서사 체크리스트 발급" }
+        ]
+      }
+    };
+
+    let currentType = "all";
+    let currentRegion = "all";
+    let searchQuery = "";
+    const submissions = [];
+
+    /* 배포 시 폼 수신 주소(예: Formspree "https://formspree.io/f/xxxxxxx")를 넣으면
+       신청 접수와 동시에 JSON으로 자동 POST 합니다. 비워 두면 이 기기(localStorage)에
+       저장되고, 완료 화면에서 이메일 보내기(mailto)·내용 복사로 전달합니다. */
+    const FORM_ENDPOINT = "";
+    const CONTACT_MAIL = "chopd79@naver.com";
+    let lastSubmission = null;
+
+    function pad2(n) { return String(n).padStart(2, "0"); }
+
+    function makeReceipt() {
+      const d = new Date();
+      const rnd = Math.random().toString(36).slice(2, 6).toUpperCase();
+      return "WI-" + d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + "-" + rnd;
+    }
+
+    function formatTime(iso) {
+      const d = new Date(iso);
+      return d.getFullYear() + "." + pad2(d.getMonth() + 1) + "." + pad2(d.getDate()) + " " + pad2(d.getHours()) + ":" + pad2(d.getMinutes());
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    function submissionRows(s) {
+      return [
+        ["접수번호", s.receipt],
+        ["선택 프로그램", s.plan],
+        ["성함", s.name],
+        ["연락처 / 카카오톡", s.contact],
+        ["목표 대학 / 고민", s.target || "-"],
+        ["접수 시각", formatTime(s.at)]
+      ];
+    }
+
+    function submissionText(s) {
+      return "[WIDE INFO 신청]\n" + submissionRows(s).map(r => r[0] + ": " + r[1]).join("\n");
+    }
+
+    function mailtoHref(s) {
+      const subject = "[WIDE INFO] " + s.plan + " 신청 - " + s.name;
+      const body = submissionText(s) + "\n\n보낼 곳: " + CONTACT_MAIL;
+      return "mailto:" + CONTACT_MAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    }
+
+    function showDone(s) {
+      document.getElementById("modal-form").classList.add("hidden");
+      document.getElementById("modal-done").classList.remove("hidden");
+      document.getElementById("done-title").textContent = s.name + "님, [" + s.plan + "] 신청이 접수되었습니다.";
+      document.getElementById("done-receipt").textContent = s.receipt;
+      document.getElementById("done-summary").innerHTML = submissionRows(s).map(r => `
+        <div class="flex gap-3">
+          <dt class="w-24 shrink-0 text-zinc-500">${r[0]}</dt>
+          <dd class="flex-1 font-medium text-zinc-100">${escapeHtml(String(r[1])).replace(/\n/g, "<br />")}</dd>
+        </div>`).join("");
+      document.getElementById("btn-mailto").href = mailtoHref(s);
+      document.getElementById("copybox").value = submissionText(s) + "\n보낼 곳: " + CONTACT_MAIL;
+      document.getElementById("copybox").classList.add("hidden");
+      document.getElementById("btn-copy-label").textContent = "신청 내용 복사";
+    }
+
+    function copyWithFallback(text) {
+      const box = document.getElementById("copybox");
+      box.value = text;
+      box.classList.remove("hidden");
+      box.focus();
+      box.select();
+      let ok = false;
+      try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+      return ok;
+    }
+
+    function renderUniversities() {
+      const grid = document.getElementById("univ-grid");
+      const empty = document.getElementById("univ-empty");
+      const filtered = UNIVERSITIES.filter(u => {
+        const matchType = currentType === "all" || u.type === currentType;
+        const matchRegion = currentRegion === "all" || u.region === currentRegion;
+        const q = searchQuery.trim().toLowerCase();
+        const matchQuery = !q || u.name.toLowerCase().includes(q) || u.dept.toLowerCase().includes(q) || u.detail.toLowerCase().includes(q);
+        return matchType && matchRegion && matchQuery;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+
+      empty.classList.add("hidden");
+      const typeLabelMap = { writing: "필기·이야기구성", oral: "구술·장면분석", holistic: "학종·수능중심" };
+      grid.innerHTML = filtered.map(u => `
+        <div class="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5 transition hover:border-zinc-700">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded bg-zinc-800 px-2 py-0.5 text-[11px] font-semibold text-zinc-300">${u.region === "capital" ? "수도권" : "지방권"}</span>
+              <span class="text-[11px] font-semibold text-amber-400">${typeLabelMap[u.type]}</span>
+            </div>
+            <h3 class="mt-3 text-lg font-bold text-white">${u.name}</h3>
+            <p class="text-xs text-zinc-400">${u.dept}</p>
+            <div class="mt-3 rounded-lg bg-zinc-950 px-3 py-2 text-xs font-semibold text-amber-300">${u.ratio}</div>
+          </div>
+          <p class="mt-3 text-xs leading-relaxed text-zinc-300">${u.detail}</p>
+        </div>
+      `).join("");
+    }
+
+    function updateDiagnosis() {
+      const grade = document.getElementById("diag-grade").value;
+      const strength = document.getElementById("diag-strength").value;
+      const region = document.getElementById("diag-region").value;
+
+      let title = "";
+      let badge = "";
+      let desc = "";
+      let univList = [];
+
+      if (strength === "portfolio" && grade === "high") {
+        title = "상위권 학종·면접 + 스토리보드 병행 전략";
+        badge = "추천: 파이널 1:1 코칭";
+        desc = "내신 경쟁력이 뛰어나므로 실기 경쟁률 80:1을 피하고 학종과 실기 병행 대학으로 안정성과 상향을 동시에 노려야 합니다. AI 시각화 포트폴리오와 면접 논리를 결합하면 최상위권 합격 확률이 극대화됩니다.";
+        univList = [
+          { n: "동국대 영화영상", t: "Do Dream 학종 + 면접" },
+          { n: "성균관대 연기예술(연출)", t: "학종 기반 면접" },
+          { n: "한양대 연극영화(영화)", t: "정시 수능+학종 트랙" },
+          { n: "건국대 영화전공", t: "1차 서류 + 2차 스토리보드" }
+        ];
+      } else if (strength === "oral") {
+        title = "시나리오 분석 · 구술면접 집중 공략 전략";
+        badge = "추천: 1:1 실기 첨삭 · 수시 6장 컨설팅";
+        desc = "말하기와 순발력이 강점이라면 실기 비중 70~90%의 구술·장면분석 대학이 가장 유리합니다. 서수석 프로듀서의 제작 전 과정 실무 지식과 다대일 압박 면접 훈련으로 전국구 합격을 노립니다.";
+        univList = region === "capital"
+          ? [
+              { n: "서경대 영화영상", t: "1차 구술 100% · 2차 80%" },
+              { n: "숭실대 영화예술", t: "구술 + 영상비평" },
+              { n: "서울예대 영화", t: "작문 + 이미지분석 구두문답" },
+              { n: "수원대 영화예술", t: "시나리오 분석 구술 5분 · 실기 88.2%" },
+              { n: "용인대 영화영상", t: "시나리오 장면화 구술 4분 · 실기 70%" },
+              { n: "성결대 영화영상", t: "제시문답 40분 구성 후 구술 · 실기 80%" }
+            ]
+          : [
+              { n: "청주대 영화영상", t: "54명 선발 · 장면구성 구술 80%" },
+              { n: "경성대 영화전공", t: "실기 90% 이야기구성 구술" },
+              { n: "서경대 영화영상", t: "1차 구술 100%" },
+              { n: "대진대 영화영상", t: "면접형 · 실기 80% 구술면접" }
+            ];
+      } else {
+        title = "실기 80~100% · 서사/이야기 구성 올인 전략";
+        badge = grade === "low" ? "추천: 1:1 실기 첨삭 + 파이널 코칭" : "추천: 1:1 실기 첨삭 · 수시 6장 컨설팅";
+        desc = "내신 반영이 적거나 국영 중심인 실기 위주 대학에 집중해야 합니다. 조성환 프로듀서의 상업영화 로그라인·3막 구조 공식을 50~180분 타임어택으로 체화해 서사 완성도로 승부합니다.";
+        univList = region === "capital"
+          ? [
+              { n: "한예종 영상원 영화과", t: "1차 글쓰기 80% · 2차 60%" },
+              { n: "세종대 영화예술", t: "1단계 스토리구성 100%" },
+              { n: "중앙대 영화전공", t: "실기 80% (수능최저 2합6)" },
+              { n: "단국대 · 국민대", t: "이야기구성 실기 70~80%" }
+            ]
+          : [
+              { n: "한예종 · 세종대", t: "스토리구성 실기 80~100%" },
+              { n: "서울예대 영화", t: "작문 50분 + 이미지분석" },
+              { n: "공주대 영상학과", t: "시나리오 구성 실기 70%" },
+              { n: "단국대 · 청주대", t: "서사 구성 + 구술 병행" }
+            ];
+      }
+
+      document.getElementById("diag-title").textContent = title;
+      document.getElementById("diag-badge").textContent = badge;
+      document.getElementById("diag-desc").textContent = desc;
+      document.getElementById("diag-univs").innerHTML = univList.map(item => `
+        <div class="rounded-xl border border-zinc-800 bg-zinc-900/80 px-3.5 py-2.5">
+          <div class="text-sm font-bold text-white">${item.n}</div>
+          <div class="mt-0.5 text-xs text-zinc-400">${item.t}</div>
+        </div>
+      `).join("");
+    }
+
+    let currentPhase = 1;
+    let currentTrack = "A";
+
+    function renderCurriculum(phase, trackKey) {
+      currentPhase = Number(phase);
+      if (trackKey) currentTrack = trackKey;
+      const data = PHASE_DATA[currentPhase];
+
+      document.querySelectorAll(".phase-tab").forEach(btn => {
+        const active = Number(btn.dataset.phase) === currentPhase;
+        btn.className = active
+          ? "phase-tab rounded-2xl border border-amber-400/60 bg-amber-400/10 p-4 text-left transition"
+          : "phase-tab rounded-2xl border border-zinc-800 bg-zinc-900/60 p-4 text-left transition hover:border-zinc-700";
+        const topRow = btn.querySelector("div:first-child");
+        topRow.querySelector("span:first-child").className = active ? "text-xs font-bold text-amber-400" : "text-xs font-bold text-zinc-400";
+        topRow.querySelector("span:last-child").className = active
+          ? "rounded bg-amber-400/20 px-2 py-0.5 text-[11px] font-semibold text-amber-300"
+          : "rounded bg-zinc-800 px-2 py-0.5 text-[11px] font-semibold text-zinc-300";
+        btn.querySelector("div:nth-child(2)").className = active ? "mt-1.5 text-base font-bold text-white" : "mt-1.5 text-base font-bold text-zinc-200";
+      });
+
+      const container = document.getElementById("curr-detail");
+
+      if (currentPhase === 1) {
+        container.innerHTML = `
+          <span class="inline-block rounded-md bg-amber-400/15 px-2.5 py-1 text-xs font-semibold text-amber-300">${data.badge}</span>
+          <h3 class="mt-3 text-xl font-bold text-white sm:text-2xl">${data.title}</h3>
+          <p class="mt-2.5 text-sm leading-relaxed text-zinc-300">${data.desc}</p>
+          <div class="mt-6 grid gap-4 sm:grid-cols-2">
+            ${data.weeks.map(item => `
+              <div class="rounded-xl border border-zinc-800 bg-zinc-950 p-4">
+                <div class="flex items-center justify-between text-xs">
+                  <span class="font-bold text-amber-400">${item.w}</span>
+                  <span class="rounded bg-zinc-800 px-2 py-0.5 text-[11px] text-zinc-300">${item.pd}</span>
+                </div>
+                <div class="mt-2 text-base font-bold text-white">${item.title}</div>
+                <p class="mt-1.5 text-xs leading-relaxed text-zinc-300">${item.body}</p>
+              </div>
+            `).join("")}
+          </div>
+        `;
+      } else if (currentPhase === 2) {
+        const track = data.tracks[currentTrack];
+        container.innerHTML = `
+          <span class="inline-block rounded-md bg-amber-400/15 px-2.5 py-1 text-xs font-semibold text-amber-300">${data.badge}</span>
+          <h3 class="mt-3 text-xl font-bold text-white sm:text-2xl">${data.title}</h3>
+          <p class="mt-2.5 text-sm leading-relaxed text-zinc-300">${data.desc}</p>
+
+          <div class="mt-5 flex flex-wrap gap-2" role="group" aria-label="3대 트랙 선택">
+            ${["A", "B", "C"].map(k => `
+              <button type="button" data-track="${k}" class="track-sub-btn rounded-xl px-4 py-2 text-xs font-bold transition ${k === currentTrack ? "bg-amber-400 text-zinc-950" : "border border-zinc-700 bg-zinc-950 text-zinc-300 hover:border-amber-400/50"}">
+                ${data.tracks[k].label}
+              </button>
+            `).join("")}
+          </div>
+
+          <div class="mt-5 rounded-xl border border-zinc-800 bg-zinc-950 p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800 pb-3">
+              <div class="text-sm font-bold text-white">${track.label}</div>
+              <span class="rounded bg-amber-400/15 px-2.5 py-0.5 text-xs font-semibold text-amber-300">${track.pd}</span>
+            </div>
+            <div class="mt-3 text-xs font-semibold text-zinc-400">대상 대학: <span class="text-zinc-200">${track.univs}</span></div>
+            <p class="mt-2.5 text-sm leading-relaxed text-zinc-300">${track.summary}</p>
+            <div class="mt-4 space-y-2">
+              ${track.drills.map(d => `<div class="rounded-lg border border-zinc-800/80 bg-zinc-900/70 px-3.5 py-2.5 text-xs leading-relaxed text-zinc-200">${d}</div>`).join("")}
+            </div>
+          </div>
+        `;
+
+        container.querySelectorAll(".track-sub-btn").forEach(btn => {
+          btn.addEventListener("click", () => renderCurriculum(2, btn.dataset.track));
+        });
+      } else {
+        container.innerHTML = `
+          <span class="inline-block rounded-md bg-amber-400/15 px-2.5 py-1 text-xs font-semibold text-amber-300">${data.badge}</span>
+          <h3 class="mt-3 text-xl font-bold text-white sm:text-2xl">${data.title}</h3>
+          <p class="mt-2.5 text-sm leading-relaxed text-zinc-300">${data.desc}</p>
+          <div class="mt-6 grid gap-4 md:grid-cols-3">
+            ${data.modules.map(m => `
+              <div class="rounded-xl border border-zinc-800 bg-zinc-950 p-4">
+                <span class="text-xs font-bold text-amber-400">${m.tag}</span>
+                <div class="mt-1.5 text-base font-bold text-white">${m.title}</div>
+                <p class="mt-2 text-xs leading-relaxed text-zinc-300">${m.body}</p>
+              </div>
+            `).join("")}
+          </div>
+          <div class="mt-6 flex flex-col gap-3 rounded-xl bg-amber-400/10 p-4 sm:flex-row sm:items-center sm:justify-between">
+            <div class="text-xs text-amber-100">
+              <strong class="text-amber-300">수시 6장 대학별 파이널 팩</strong>은 지원 대학 확정 후 맞춤 스케줄로 배정됩니다.
+            </div>
+            <button type="button" id="btn-final-apply" class="shrink-0 rounded-lg bg-amber-400 px-4 py-2 text-xs font-bold text-zinc-950 transition hover:bg-amber-300">
+              파이널 팩 상담 신청
+            </button>
+          </div>
+        `;
+        const finalBtn = document.getElementById("btn-final-apply");
+        if (finalBtn) {
+          finalBtn.addEventListener("click", () => openModal("파이널 실전 모의면접 · 포트폴리오 1:1 코칭"));
+        }
+      }
+    }
+
+    function openModal(presetPlan) {
+      const modal = document.getElementById("apply-modal");
+      const form = document.getElementById("modal-form");
+      const done = document.getElementById("modal-done");
+      if (form && done) {
+        form.classList.remove("hidden");
+        done.classList.add("hidden");
+      }
+      const sel = document.getElementById("m-plan");
+      if (presetPlan && Array.from(sel.options).some(o => o.value === presetPlan)) {
+        sel.value = presetPlan;
+      }
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeModal() {
+      const modal = document.getElementById("apply-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.remove("hidden");
+      setTimeout(() => toast.classList.add("hidden"), 4000);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      if (window.lucide) lucide.createIcons();
+      renderUniversities();
+      updateDiagnosis();
+      renderCurriculum(1);
+
+      document.getElementById("btn-mobile-menu").addEventListener("click", () => {
+        document.getElementById("mobile-menu").classList.toggle("hidden");
+      });
+      document.querySelectorAll(".mobile-nav-link").forEach(link => {
+        link.addEventListener("click", () => document.getElementById("mobile-menu").classList.add("hidden"));
+      });
+
+      document.querySelectorAll(".univ-type-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          currentType = btn.dataset.type;
+          document.querySelectorAll(".univ-type-btn").forEach(b => {
+            b.className = b === btn
+              ? "univ-type-btn rounded-lg bg-amber-400 px-3.5 py-1.5 text-xs font-semibold text-zinc-950 transition"
+              : "univ-type-btn rounded-lg border border-zinc-800 bg-zinc-900 px-3.5 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-zinc-700";
+          });
+          renderUniversities();
+        });
+      });
+
+      document.querySelectorAll(".univ-region-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          currentRegion = btn.dataset.region;
+          document.querySelectorAll(".univ-region-btn").forEach(b => {
+            b.className = b === btn
+              ? "univ-region-btn rounded-md bg-zinc-800 px-3 py-1 text-xs font-semibold text-white"
+              : "univ-region-btn rounded-md px-3 py-1 text-xs font-medium text-zinc-400 hover:text-white";
+          });
+          renderUniversities();
+        });
+      });
+
+      document.getElementById("univ-search").addEventListener("input", e => {
+        searchQuery = e.target.value;
+        renderUniversities();
+      });
+
+      document.getElementById("diag-form").addEventListener("submit", e => {
+        e.preventDefault();
+        updateDiagnosis();
+        showToast("입력하신 조건으로 맞춤 지원 전략이 업데이트되었습니다.");
+      });
+
+      document.querySelectorAll(".phase-tab").forEach(btn => {
+        btn.addEventListener("click", () => renderCurriculum(btn.dataset.phase));
+      });
+
+      document.querySelectorAll(".faq-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const body = btn.nextElementSibling;
+          const icon = btn.querySelector("svg");
+          body.classList.toggle("hidden");
+          if (icon) icon.style.transform = body.classList.contains("hidden") ? "rotate(0deg)" : "rotate(180deg)";
+        });
+      });
+
+      document.getElementById("btn-open-modal-nav").addEventListener("click", () => openModal("90분 실기 해부 라이브 특강"));
+      document.getElementById("btn-open-modal-mobile").addEventListener("click", () => {
+        document.getElementById("mobile-menu").classList.add("hidden");
+        openModal("90분 실기 해부 라이브 특강");
+      });
+      document.getElementById("btn-hero-apply").addEventListener("click", () => openModal("90분 실기 해부 라이브 특강"));
+      document.getElementById("btn-diag-apply").addEventListener("click", () => {
+        const badge = document.getElementById("diag-badge").textContent;
+        if (badge.includes("1:1 실기 첨삭")) openModal("1:1 실기 첨삭 · 수시 6장 전략 컨설팅");
+        else openModal("파이널 실전 모의면접 · 포트폴리오 1:1 코칭");
+      });
+
+      document.querySelectorAll(".plan-apply-btn").forEach(btn => {
+        btn.addEventListener("click", () => openModal(btn.dataset.plan));
+      });
+
+      document.getElementById("btn-close-modal").addEventListener("click", closeModal);
+      document.getElementById("btn-done-close").addEventListener("click", closeModal);
+      document.getElementById("apply-modal").addEventListener("click", e => {
+        if (e.target.id === "apply-modal") closeModal();
+      });
+
+      document.getElementById("btn-copy").addEventListener("click", () => {
+        if (!lastSubmission) return;
+        const text = submissionText(lastSubmission) + "\n보낼 곳: " + CONTACT_MAIL;
+        const label = document.getElementById("btn-copy-label");
+        const markCopied = () => {
+          label.textContent = "복사되었습니다";
+          showToast("신청 내용이 클립보드에 복사되었습니다. 메일·문자·카카오톡으로 붙여넣어 보내 주세요.");
+          setTimeout(() => { label.textContent = "신청 내용 복사"; }, 2500);
+        };
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(markCopied).catch(() => {
+            if (copyWithFallback(text)) markCopied();
+            else showToast("복사가 막혔습니다. 아래 텍스트 상자에서 직접 선택해 복사해 주세요.");
+          });
+        } else if (copyWithFallback(text)) {
+          markCopied();
+        } else {
+          showToast("복사가 막혔습니다. 아래 텍스트 상자에서 직접 선택해 복사해 주세요.");
+        }
+      });
+
+      document.getElementById("modal-form").addEventListener("submit", e => {
+        e.preventDefault();
+        const name = document.getElementById("m-name").value.trim();
+        const contact = document.getElementById("m-contact").value.trim();
+        const plan = document.getElementById("m-plan").value;
+        const target = document.getElementById("m-target").value.trim();
+        if (!name || !contact) return;
+
+        const data = {
+          receipt: makeReceipt(),
+          plan, name, contact, target,
+          at: new Date().toISOString()
+        };
+        submissions.push(data);
+        lastSubmission = data;
+        try {
+          localStorage.setItem("wideInfo.apply." + data.receipt, JSON.stringify(data));
+          localStorage.setItem("wideInfo.lastReceipt", data.receipt);
+        } catch (err) { /* 사생활 보호 모드 등 기기 저장이 막힌 경우 */ }
+
+        showDone(data);
+        e.target.reset();
+
+        if (FORM_ENDPOINT) {
+          const note = document.getElementById("done-note");
+          note.textContent = "신청 내용을 접수처로 전송하고 있습니다…";
+          fetch(FORM_ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify(data)
+          }).then(res => {
+            if (!res.ok) throw new Error("status " + res.status);
+            note.textContent = "신청 내용이 접수처로 전달되었습니다. 필요하면 아래 이메일로도 보내 주세요.";
+          }).catch(() => {
+            note.textContent = "자동 전송이 지연되어 이 기기에 먼저 저장했습니다. 아래 이메일로 보내기로 신청 내용을 전달해 주세요.";
+          });
+        }
+        showToast(`${name}님, [${plan}] 신청이 접수되었습니다. 이메일로 보내기로 내용을 전달해 주세요.`);
+      });
+    });
+  </script>
+</body>
+</html>
